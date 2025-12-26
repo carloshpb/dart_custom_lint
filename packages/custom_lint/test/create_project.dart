@@ -34,7 +34,7 @@ class TestLintRule {
     this.onVariable = '',
     this.ruleMembers = '',
     this.fixes = const [],
-    this.errorSeverity = ErrorSeverity.INFO,
+    this.errorSeverity = DiagnosticSeverity.INFO,
   });
 
   final String code;
@@ -44,7 +44,7 @@ class TestLintRule {
   final String onVariable;
   final String ruleMembers;
   final List<TestLintFix> fixes;
-  final ErrorSeverity errorSeverity;
+  final DiagnosticSeverity errorSeverity;
 
   void run(StringBuffer buffer) {
     final fixesCode = fixes.isEmpty

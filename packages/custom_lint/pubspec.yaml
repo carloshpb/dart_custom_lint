@@ -8,14 +8,15 @@ environment:
   sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
-  analyzer: ^8.0.0
-  analyzer_plugin: ^0.13.0
+  analyzer: ^9.0.0
+  analyzer_plugin: ^0.13.11
   args: ^2.3.1
   async: ^2.9.0
   ci: ^0.1.0
   cli_util: ^0.4.2
   collection: ^1.16.0
-  custom_lint_core: 0.8.1
+  custom_lint_core:
+    path: ../custom_lint_core
   freezed_annotation: ^3.0.0
   json_annotation: ^4.7.0
   meta: ^1.7.0
@@ -32,7 +33,12 @@ dev_dependencies:
   benchmark_harness: ^2.2.0
   build_runner: ^2.5.0
   file: ^7.0.0
-  freezed: ^3.2.1
+  # freezed: ^3.2.1
+  freezed:
+    git:
+      url: https://github.com/carloshpb/freezed.git
+      ref: bump_analyzer_9
+      path: packages/freezed
   glob: ^2.1.2
   json_serializable: ^6.5.4
   test: ^1.20.2

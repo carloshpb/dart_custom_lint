@@ -7,8 +7,8 @@ environment:
   sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
-  analyzer: ^8.0.0
-  analyzer_plugin: ^0.13.0
+  analyzer: ^9.0.0
+  analyzer_plugin: ^0.13.11
   collection: ^1.16.0
   # Using tight constraints as custom_lint_builder communicate with each-other
   # using a specific contract
@@ -17,7 +17,8 @@ dependencies:
   # using a specific contract
   custom_lint_core: 0.8.1
   # Using loose constraint to support a range of analyzer versions.
-  custom_lint_visitor: ^1.0.0
+  custom_lint_visitor:
+    path: ../custom_lint_visitor
   glob: ^2.1.1
   hotreloader: ">=3.0.5 <5.0.0"
   meta: ^1.7.0
